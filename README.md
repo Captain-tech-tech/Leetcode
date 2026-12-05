@@ -23,4 +23,16 @@ code done on Leetcode
 |  |
 | ------- |
 | [0894-all-possible-full-binary-trees](https://github.com/Captain-tech-tech/Leetcode/tree/master/0894-all-possible-full-binary-trees) |
+## Array
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Captain-tech-tech/Leetcode/tree/master/0217-contains-duplicate) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Captain-tech-tech/Leetcode/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Captain-tech-tech/Leetcode/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
