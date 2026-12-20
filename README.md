@@ -10,6 +10,7 @@ code done on Leetcode
 ## Tree
 |  |
 | ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Captain-tech-tech/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0894-all-possible-full-binary-trees](https://github.com/Captain-tech-tech/Leetcode/tree/master/0894-all-possible-full-binary-trees) |
 ## Recursion
 |  |
@@ -22,6 +23,7 @@ code done on Leetcode
 ## Binary Tree
 |  |
 | ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Captain-tech-tech/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0894-all-possible-full-binary-trees](https://github.com/Captain-tech-tech/Leetcode/tree/master/0894-all-possible-full-binary-trees) |
 ## Array
 |  |
@@ -41,4 +43,12 @@ code done on Leetcode
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Captain-tech-tech/Leetcode/tree/master/0219-contains-duplicate-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Captain-tech-tech/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Captain-tech-tech/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->
